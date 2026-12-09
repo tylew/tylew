@@ -39,9 +39,10 @@ Founding/early engineer adept at building production agentic AI systems. High ow
 \textbf{Voltus} – Remote, USA\\
 \textit{Software Engineer II} \hfill Jun 2026 – Present
 \begin{itemize}[leftmargin=1.5em]
-\item Own Brightfield's financial/regulatory modeling engine as the team's de facto energy physics/markets SME, cataloging rate structures and incentive logic across the US and Canada. Cut proposal turnaround from 1+ months to under a day, letting sales run proposals in parallel instead of serially.
-\item Built the agentic site-identification pipeline that replaced manual territory triage: ingests internal pipeline and geospatial data to identify and pre-model sites before first outreach, cutting multi-month prospecting to hours and raising sales velocity by an order of magnitude.
-\item Run a heavy spec/plan/test SDLC: CI-gated validation, feature-flagged zero-downtime rollouts, and correctness-by-construction instead of reactive bug-fixing.
+\item Reduced full address-to-proposal time from 1+ months to \textbf{under 15 minutes, fully automated}, by replacing two serial manual stages with an agentic pipeline and a modeling engine.
+\item \textbf{Agent dev:} site-identification pipeline ingesting internal pipeline and geospatial data to pre-model sites before first outreach, cutting multi-month prospecting entirely; plus an agent-driven proposal engine that hooks the sales team directly into the backend modeling system.
+\item \textbf{Backend:} financial/regulatory modeling engine, built on prior energy-markets knowledge plus fast ramp-up from the team's domain SMEs, cataloging rate structures and incentive logic across the US and Canada.
+\item \textbf{Infrastructure:} CI-gated validation, feature-flagged zero-downtime rollouts, correctness-by-construction instead of reactive bug-fixing. Tools: AWS, Terraform, Nomad, Traefik, Redash.
 \end{itemize}
 
 \textbf{Brightfield AI} – Santa Barbara, CA\\
@@ -81,6 +82,7 @@ Founding/early engineer adept at building production agentic AI systems. High ow
 \end{itemize}
 
 \textbf{Agentic orchestration systems}: multi-agent, role-based A2A systems built on Hermes, Grok Bot, and HerdR, run across both personal and a{\symbolfont ✱}Titan business operations.\\[3pt]
+\textbf{pl4m} (pl4m.com): agent-native artifact hosting platform, agents publish AI-generated HTML/JSX/Vite artifacts via API/MCP, served on Cloudflare Workers/R2 with Postgres and Stripe billing.\\[3pt]
 \textbf{Tax-Code-Graph-RAG} (github.com/tylew): GraphRAG over the IRS tax code, built on Neo4j, LangChain/LlamaIndex, and FastAPI.
 
 \noindent\rule{\textwidth}{0.4pt}

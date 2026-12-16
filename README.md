@@ -7,7 +7,7 @@ _School taught you how to make -- but it never taught you how to build._
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Tylew) |
 [![Website](https://img.shields.io/badge/Website-100lewis.com-e6f542)](https://100lewis.com) |
 [![Email me](https://img.shields.io/badge/Email-tyler@pl4m.com-ce42f5)](mailto:tyler@pl4m.com) |
-[![Resume](https://img.shields.io/badge/Resume-Download_PDF-orange)](https://github.com/Tylew/tylew/releases/latest/download/TylerLewis_resume-latest.pdf)
+[![Resume](https://img.shields.io/badge/Resume-View_PDF-orange)](https://tylew.github.io/tylew/resume.pdf)
 
 </div>
 

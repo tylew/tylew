@@ -36,3 +36,4 @@ latexmkrc
 *.DS_Store
 .idea/
 cover_letters/
+playground/

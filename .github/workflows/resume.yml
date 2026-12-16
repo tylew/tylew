@@ -9,6 +9,12 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
 
 jobs:
   build-and-release:
@@ -68,3 +74,23 @@ jobs:
             ${{ env.FILENAME }}.pdf
             TylerLewis_resume-latest.pdf
           fail_on_unmatched_files: true
+
+      - name: Prepare Pages site
+        run: |
+          mkdir -p public
+          cp TylerLewis_resume-latest.pdf public/resume.pdf
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy-pages:
+    needs: build-and-release
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

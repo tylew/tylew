@@ -1,6 +1,6 @@
 \documentclass[a4paper,10pt]{article}
 \usepackage{geometry}
-\geometry{margin=0.6in}
+\geometry{left=0.6in,right=0.6in,top=0.52in,bottom=0.52in}
 \usepackage{enumitem}
 \usepackage{hyperref}
 \usepackage{titlesec}
@@ -17,7 +17,7 @@
 \setlength{\parindent}{0pt}
 \setlength{\belowcaptionskip}{0pt}
 \titleformat{\section}{\large\bfseries}{}{0em}{}
-\titlespacing*{\section}{0pt}{0pt}{4pt}
+\titlespacing*{\section}{0pt}{0pt}{2pt}
 \titleformat{\subsection}{\bfseries}{}{0em}{}
 \titlespacing*{\subsection}{0pt}{4pt}{2pt}
 
@@ -38,63 +38,63 @@ Founding/early engineer who builds production systems end to end, from backend/i
 
 \textbf{Voltus} – Remote, USA\\
 \textit{Software Engineer -- Commercial Battery Sales Products} \hfill Jun 2026 – Present\\
-\small Voltus operates a global energy procurement platform, monetizing unused utility-allocated energy capacity, brokering it between hyperscalers, utilities, and large commercial entities -- Voltus deploys commercial batteries at scale to meet surging grid demand with energy flexibility. Customers include Google, Meta, Amazon, Target, Walmart.\normalsize
+\small Voltus operates a global energy procurement platform and deploys commercial batteries at scale for grid flexibility. Customers include Google, Meta, Amazon, Target, Walmart.\normalsize
 \begin{itemize}[leftmargin=1.5em]
-\item \textbf{Eliminated manual site-identification} and CRM population with a reasoning-based pipeline utilizing Voltus' breadth of proprietary data to identify and pre-model prospective battery customers before first outreach.
-\item \textbf{Reduced time-to-proposal from 1+ months to under 15 minutes}, and systemized the post-outreach process through a signed proposal, customer self serve, and the start of physical asset deployment.
-\item \textbf{Backend \& Infrastructure:} financial/regulatory modeling engine with MCP hooks giving the sales team direct, self-serve access from their existing agent interfaces; CI-gated validation and feature-flagged zero-downtime rollouts (AWS, Terraform, Nomad, Traefik, Redash, LaunchDarkly, Buildkite) cut regressions reaching production.
-\item \textbf{Energy markets:} brought prior knowledge to serve Voltus' sales teams, building on the team's deep domain expertise to encode US/Canada rate structures and incentive logic.
+\item \textbf{Automated site identification and CRM entry} with a reasoning-based pipeline utilizing Voltus' breadth of proprietary data to identify and pre-model prospective battery customers before first outreach.
+\item \textbf{Cut time-to-proposal from 1+ months to under 15 minutes}, and systemized the post-outreach process through a signed proposal, customer self serve, and the start of physical asset deployment.
+\item \textbf{Gave sales self-serve access through MCP:} financial/regulatory modeling engine with MCP hooks the sales team uses directly from their existing agent interfaces.
+\item \textbf{Built an AI-native SDLC with human, model, and code grading:} tuned for high-accuracy financial modeling and domain logic, paired with CI-gated validation and feature-flagged zero-downtime rollouts (AWS, Terraform, Nomad, Traefik, Redash, LaunchDarkly, Buildkite).
+\item \textbf{Encoded US/Canada rate and incentive logic}, bringing prior knowledge to serve Voltus' sales teams.
 \end{itemize}
 
 \textbf{Brightfield Infrastructure} – Santa Barbara, CA\\
 \textit{Founding Engineer} \hfill Dec 2025 – Jun 2026\\
 \small First software hire: sole engineer building Brightfield's agentic pipeline that turns a street address into a deployable commercial battery proposal. Led the system through \textbf{Voltus' acquisition of Brightfield, June 2026}.\normalsize
 \begin{itemize}[leftmargin=1.5em]
-\item \textbf{Owned full stack:} backend/data infrastructure, product UI, and the early automation layer.
+\item \textbf{Owned the full stack solo:} backend/data infrastructure, product UI, and the early automation layer.
+\end{itemize}
+
+\textbf{aTitan} (atitan.tech), tech house, \textit{Founder} \hfill Sep 2023 -- Present\\
+\small Built a team shipping shared-audio hardware/software and agentic tooling across three products.\normalsize
+\begin{itemize}[leftmargin=1.5em]
+\item \textbf{SplitR, demoed at CES 2026}: pairing-free, one-to-many broadcast audio transmitter.
+\item \textbf{connectR}: social music discovery and group listening platform.
+\item \textbf{Platform (pl4m.com), agent-native hosting}: agents publish HTML/JSX/Vite artifacts via API/MCP, served globally and access-controlled on Cloudflare Workers/R2 with Postgres.
 \end{itemize}
 
 \textbf{Hansji Hospitality Ventures} – Irvine, CA\\
 \textit{Software Engineer} \hfill May 2024 – Dec 2025\\
 \small Hansji Hospitality Ventures operates a \$30M-ARR, multi-hotel portfolio.\normalsize
 \begin{itemize}[leftmargin=1.5em]
-\item \textbf{Developed a property-ops product suite:} a real-time revenue management system (market forecasting and room pricing) turning an 8-hour manual workday into system-reviewed oversight; a BI/analytics dashboard for on-floor and upper management; a purchase/inventory tracker; and an expensing service.
-\item \textbf{Backend \& Infrastructure:} owned cloud infra (GCP, Terraform, IAM, Google Workspace); a Kafka stream from the PMS powering real-time BI; Plaid-based reconciliation and a custom IAM framework.
-\end{itemize}
-
-\textbf{Clean Coalition} – Santa Barbara, CA\\
-\textit{Backend and Battery Dispatch Modeling Engineer (Remote)} \hfill Jan 2023 – May 2024
-\begin{itemize}[leftmargin=1.5em]
-\item Built battery dispatch algorithms and a cloud platform standardizing microgrid feasibility/economic analysis and proposal workflows.
-\item Supported commercial solar/battery project lifecycles with standard workflows; mentored a junior developer.
+\item \textbf{Turned an 8-hour manual workday into oversight} with a property-ops product suite: a real-time revenue management system (market forecasting and room pricing); a BI/analytics dashboard for on-floor and upper management; a purchase/inventory tracker; and an expensing service.
+\item \textbf{Owned cloud infrastructure and data pipelines:} GCP, Terraform, and Google Workspace; a Kafka stream from the PMS powering real-time BI; Plaid-based reconciliation and role-based access for hotel ops.
 \end{itemize}
 
 \vspace{0.3em}
 
 \textbf{Additional Experience}
 \begin{itemize}[leftmargin=1.5em]
+\item \textbf{Clean Coalition}, Santa Barbara, CA (Jun 2021 -- May 2024, on and off through college): Backend and Battery Dispatch Modeling Engineer. \textbf{Built battery dispatch algorithms and a microgrid platform} standardizing feasibility/economic analysis and proposal workflows. Supported commercial solar/battery project lifecycles with standard workflows; mentored a junior developer.
 \item \textbf{Continental Automotive} (May 2023 -- Dec 2024): LiDAR firmware development and hw validation.
 \item \textbf{Electriq Power} (Jun 2022 -- Nov 2022): built EnergyChain, a Hyperledger Fabric P2P energy-trading PoC; presented to the IEEE BCTE Forum.
-\item \textbf{Ocean Beauty, Alaska} (Jun 2020 -- Aug 2020): salmon cannery QC supervisor.
 \end{itemize}
+
+\noindent\rule{\textwidth}{0.4pt}
+
+\section*{SKILLS}
+\small
+\textbf{Languages:} Python, TypeScript, SQL \quad \textbf{AI \& agents:} MCP, multi-agent orchestration, evals, RAG (Neo4j, LangChain)\\
+\textbf{Backend \& auth:} Postgres, Kafka, APIs, RBAC, secrets \quad \textbf{Cloud:} AWS, GCP, Cloudflare, Terraform, Nomad, CI/CD
+\normalsize
 
 \noindent\rule{\textwidth}{0.4pt}
 
 \section*{PROJECTS}
 
-\textbf{Platform} (pl4m.com): agent-native artifact hosting platform, agents publish HTML/JSX/Vite artifacts via API/MCP, served globally and access-controlled on Cloudflare Workers/R2 with Postgres.
+\textbf{Agentic orchestration systems}: multi-agent, role-based systems on Hermes, Grok Bot, HerdR, and Slack, structured around a spec-plan-implement-review delivery loop with gated checks and output evaluation.
 
 \vspace{2pt}
-\textbf{aTitan Founder} (atitan.tech): Audio hardware and software ecosystem
-\begin{itemize}[leftmargin=1.5em]
-\item \textbf{splitR}: pairing-free, one-to-many broadcast audio transmitter.
-\item \textbf{connectR}: social music discovery and group listening platform.
-\end{itemize}
-
-\vspace{2pt}
-\textbf{Agentic orchestration systems}: multi-agent, role-based agent-to-agent systems on Hermes, Grok Bot, HerdR, and Slack, using a spec-agree-plan-implement-review workflow; run across personal, code-gen, and business operations.
-
-\vspace{2pt}
-\textbf{\href{https://github.com/tylew/Tax-Code-Graph-RAG}{tylew/Tax-Code-Graph-RAG}}: retrieval engine of the IRS tax code, built on Neo4j \& LangChain.
+\textbf{\href{https://github.com/tylew/Tax-Code-Graph-RAG}{tylew/Tax-Code-Graph-RAG}}: graph retrieval system over the IRS tax code, built on Neo4j \& LangChain.
 
 \noindent\rule{\textwidth}{0.4pt}
 
@@ -102,6 +102,6 @@ Founding/early engineer who builds production systems end to end, from backend/i
 \textbf{Chapman University} – Orange, CA, USA\\
 \textbf{M.S. Electrical Engineering and Computer Science} \hfill Dec 2025\\
 \textbf{B.S. Computer Science} \hfill May 2024\\
-Co-founded the Chapman Computer Science club.
+Co-founded the Chapman Computer Science club. Research assistant and Computer Science student tutor.
 
 \end{document}
